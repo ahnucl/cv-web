@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.bg-neutral-lightest {
+    --tw-bg-opacity: 1;
+    background-color: rgb(242 244 247 / var(--tw-bg-opacity));
+}
+
+.text-neutral-dark {
+    --tw-text-opacity: 1;
+    color: rgb(103 115 128 / var(--tw-text-opacity));
+}
